@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ard.de" channel-number="1",Das Erste HD
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="zdf.de" channel-number="2",ZDF HD
+https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="arte.de" channel-number="3",ARTE HD
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8
+#EXTINF:-1 tvg-id="phoenix.de" channel-number="4",phoenix HD
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de" channel-number="5",tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+#EXTINF:-1 tvg-id="kika.de" channel-number="6",KiKA
+https://kikageohls.akamaized.net/hls/live/2022693/livetvkika_de/master.m3u8
+#EXTINF:-1 tvg-id="dw.de" channel-number="7",Deutsche Welle
+https://dwstream4-lh.akamaized.net/i/dwstream4_live@131329/master.m3u8
+#EXTINF:-1 tvg-id="wdr.de" channel-number="10",WDR HD
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="ndr.de" channel-number="11",NDR Niedersachsen HD
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1 tvg-id="br.de" channel-number="12",BR Fernsehen Nord HD
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="swr.de" channel-number="13",SWR BW HD
+https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
+#EXTINF:-1 tvg-id="hr.de" channel-number="14",hr-fernsehen
+https://hrhlsde.akamaized.net/hls/live/2024526/hrhlsde/master.m3u8
+#EXTINF:-1 tvg-id="mdr.de" channel-number="15",MDR Sachsen HD
+https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/master.m3u8
+#EXTINF:-1 tvg-id="rbb.de" channel-number="16",rbb Berlin HD
+https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
+#EXTINF:-1 tvg-id="welt.de" channel-number="20",WELT
+https://welt.personalstream.tv/v1/master.m3u8
+#EXTINF:-1 tvg-id="bildtv.de" channel-number="21",Bild
+https://bild.personalstream.tv/v1/master.m3u8
+#EXTINF:-1 tvg-id="anixe.de" channel-number="22",ANIXE HD
+https://ma.anixa.tv/clips/stream/anixehd/index.m3u8
+#EXTINF:-1 tvg-id="dokusat.de" channel-number="23",Dokusat
+https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
+#EXTINF:-1 tvg-id="weltderwunder.de" channel-number="24",Welt der Wunder
+https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
+#EXTINF:-1 tvg-id="epg" channel-number="999",EPG
+https://epgshare01.online/epgshare01/epg_ripper_DE.xml.gz
